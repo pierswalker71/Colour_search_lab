@@ -6,7 +6,7 @@ The Colour Search Laboratory explores these questions using a rectangular field 
 
 ## How to access
 
-The tool is contained within a single HTML file. Simply download the file and open it in a web browser. It runs offline without installation.
+The tool is contained within a single HTML. It can be downloaded and run in in a browser offline without installation or can be accessed via GitHub Pages here;xxx
 
 ## Exploring levels of visual discrimination
 
@@ -20,7 +20,7 @@ These are collectively referred to as Detection, Recognition and Identification 
 
 ## How to use the tool
 
-The main control is **Colour separation**, which adjusts the colour difference between the target and background dots. Increasing the separation generally makes the target easier to distinguish. People with colour vision deficiency may find that values above 100% are needed for some colour combinations.
+The main control is **Colour separation**, which adjusts the colour difference between the target and background dots. Increasing the separation makes the target easier to distinguish. People with colour vision deficiency may find that values above 100% are needed for some colour combinations.
 
 Explore whether different colour separation thresholds are required to detect, recognise and identify the characters. Use fresh trials at each setting to keep the location, content and presence of the target unpredictable.
 
@@ -28,8 +28,9 @@ Once you have established your approximate thresholds, experiment with the other
 
 - **Luminance noise** – Varies the brightness of individual dots.
 - **Target brightness contrast** – Adjusts the brightness difference between the target and background.
-- **Colour pair type** – Selects colour combinations associated with different types of colour vision deficiency.
 - **Starting colour** – Changes the underlying colour palette.
+
+The **Colour pair type** parameter can be used to test colour combinations associated with different types of colour vision deficiency.
 
 You can also explore how target size, boundary strictness and dot size influence visual discrimination.
 
