@@ -6,7 +6,7 @@ The Colour Search Laboratory explores these questions using a rectangular field 
 
 ## How to access
 
-The tool is contained within a single HTML. It can be downloaded and run in in a browser offline without installation or can be accessed via GitHub Pages here;xxx
+The tool is contained within a single HTML. It can be downloaded and run in in a browser offline without installation or can be accessed via GitHub Pages here: https://pierswalker71.github.io/Colour_search_lab/colour_search.html 
 
 ## Exploring levels of visual discrimination
 
